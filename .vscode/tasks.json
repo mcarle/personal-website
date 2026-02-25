@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open in Browser",
+      "type": "shell",
+      "command": "open",
+      "args": ["${workspaceFolder}/index.html"],
+      "presentation": {
+        "reveal": "silent"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
